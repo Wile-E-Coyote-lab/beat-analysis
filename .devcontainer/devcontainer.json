@@ -1,7 +1,9 @@
 {
   "name": "beat-analysis",
   "image": "mcr.microsoft.com/devcontainers/python:3.12",
-  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y ffmpeg && pip install librosa soundfile",
+  "postCreateCommand": "sudo apk add --no-cache openssh && sudo ssh-keygen -A &&
+sudo /usr/sbin/sshd &&
+ -y ffmpeg && pip install librosa soundfile",
   "customizations": {
     "vscode": {
       "extensions": ["ms-python.python"]
