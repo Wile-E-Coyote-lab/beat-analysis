@@ -1,0 +1,7 @@
+.json
+{
+  "name": "Audio ML (Demucs + Basic Pitch)",
+  "image": "https://microsoft.com",
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y ffmpeg libsndfile1 && pip install --upgrade pip && pip install git+https://github.com basic-pitch"
+}
+EOF
