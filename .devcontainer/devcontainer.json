@@ -1,11 +1,8 @@
 {
   "name": "Audio ML (Demucs + Basic Pitch)",
-  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "image": "ghcr.io/wile-e-coyote-lab/beat-analysis-devcontainer:latest",
   "features": {
-    "ghcr.io/devcontainers/features/sshd:1": {
-      "version": "latest"
-    }
+    "ghcr.io/devcontainers/features/sshd:1": {}
   },
-  "postCreateCommand": "bash .devcontainer/setup.sh",
   "postStartCommand": "sudo service ssh start || sudo /usr/sbin/sshd"
 }
