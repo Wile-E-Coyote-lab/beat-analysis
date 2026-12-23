@@ -1,8 +1,7 @@
 {
-  "name": "Audio ML (Demucs + Basic Pitch)",
-  "image": "ghcr.io/wile-e-coyote-lab/beat-analysis-devcontainer:latest",
   "features": {
-    "ghcr.io/devcontainers/features/sshd:1": {}
-  },
-  "postStartCommand": "sudo service ssh start || sudo /usr/sbin/sshd"
+    "ghcr.io/devcontainers/features/sshd:1": {
+      "version": "latest"
+    }
+  }
 }
